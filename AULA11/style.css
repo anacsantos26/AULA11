@@ -1,0 +1,140 @@
+/* Aparência geral da página */
+*{
+    box-sizing: border-box;
+}
+ 
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+    color: #243247;
+    line-height: 1.5;
+}
+ 
+/* Caixa central usada em todas as páginas */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px #24324715;
+    overflow-wrap: anywhere;
+}
+ 
+h1 {
+    margin: 0 0 20px;
+    font-size: 26px;
+}
+ 
+/* Campos do formulário */
+label {
+    display: block;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+ 
+input {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: 1px solid #8794a6;
+    border-radius: 6px;
+    font: inherit;
+}
+ 
+button {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #2456b8;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+ 
+button:hover {
+    background-color: #193e89;
+}
+ 
+/* Destaque ao navegar pelo teclado */
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #2456b8;
+    outline-offset: 3px;
+}
+ 
+a {
+    color: #2456b8;
+}
+ 
+.mensagem {
+    padding: 12px;
+    background-color: #edf3ff;
+    border-left: 4px solid #2456b8;
+    border-radius: 4px;
+}
+ 
+/* Esconde a caixa quando ainda não existe mensagem */
+.mensagem:empty {
+    display: none;
+}
+
+/* =========================================
+   Estilos específicos da Área Logada (Natal)
+   ========================================= */
+.container.painel-natal {
+    max-width: 540px;
+    padding: 24px 32px;
+    border-top: 6px solid #b82424;
+}
+
+.cartao-festas {
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    background-color: #fdf6f6;
+    border-left: 4px solid #b82424;
+    border-radius: 6px;
+}
+
+.cartao-festas h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    color: #b82424;
+}
+
+.cartao-festas p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.area-imagem {
+    margin-bottom: 16px;
+}
+
+/* Garante que a imagem se ajuste à largura sem cortar o topo da página */
+.imagem-natal {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.btn-sair {
+    background-color: #b82424;
+}
+
+.btn-sair:hover {
+    background-color: #8c1b1b;
+}
